@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="structure_names">
+        <item>Eiffel Tower</item>
+        <item>Taj Mahal</item>
+        <item>Statue of Liberty</item>
+        <item>Sydney Opera House</item>
+        <item>Burj Khalifa</item>
+    </string-array>
+
+    <string-array name="structure_locations">
+        <item>Paris, France</item>
+        <item>Agra, India</item>
+        <item>New York City, USA</item>
+        <item>Sydney, Australia</item>
+        <item>Dubai, UAE</item>
+    </string-array>
+</resources>
